@@ -10,25 +10,21 @@
   <a href="https://deepvibe.eu/klausvibe">klausvibe.eu</a>
 </p>
 
-KlausVibe ist der **Claude-Build** der _Vibe_-Familie — ein Fork von ZCode, der sich auf einen einzigen Anbieter konzentriert: **Claude** (Anthropic). Ein Modell, ein Arbeitsbereich, ein Partner — kein Agent.
+KlausVibe ist der **Claude-Build** der *Vibe*-Familie — eine unabhängige, lokal-first App, die auf der Open-Source-Engine ZCode (Apache-2.0) basiert und sich auf einen einzigen Anbieter konzentriert: **Claude (Anthropic)**. Sie begann als Fork von ZCode und hat sich seitdem zu einem eigenen fokussierten Arbeitsbereich entwickelt: ein Modell, ein Arbeitsbereich, ein Partner — kein Agent.
 
-Die _Vibe_-Familie liefert eine fokussierte App pro Anbieter (DeepVibe für DeepSeek, KimiVibe für Kimi, LamaVibe für Ollama, KlausVibe für Claude, …), jede mit ihrem eigenen Charakter. Sie existiert **neben** ZCode, nicht an dessen Stelle: ZCode für den Multi-Provider-Workflow, die Vibe-Apps für alle, die ein Modell, einen Arbeitsbereich, einen Partner wollen. Den vollständigen Codebestand findest du im Hauptquellcode-Repository.
+Die *Vibe*-Familie liefert eine fokussierte App pro Anbieter — DeepVibe (DeepSeek), KimiVibe (Kimi), LamaVibe (Ollama), KlausVibe (Claude), MiniVibe (MiniMax) und TwinVibe (Gemini) — jede mit eigener Persona, eigenem Datenverzeichnis, eigener Sitzungsdatenbank und eigenem Workflow. Die Apps existieren **neben** ZCode: ZCode für den Multi-Provider-Workflow, die Vibe-Apps für ein Modell, einen Arbeitsbereich, einen Partner.
+
+## Highlights
+
+- **Eigene Identität und Daten:** separate Persona, eigenes Datenverzeichnis und eigene Sitzungsdatenbank pro Vibe-App — keine geteilten Chats, Aufgaben oder Zugangsdaten mit Schwester-Apps.
+- **Umziehen ohne Verlust der Historie:** einen Arbeitsbereichsordner neu verknüpfen oder eine einzelne Aufgabe zwischen Projekten verschieben; Sitzungen, Aufgaben, Gruppen, Automatisierungen, Archivstatus und Projektgedächtnis bleiben erhalten.
+- **Archivansicht:** Aufgaben archivieren und aus der Archivansicht wiederherstellen.
+- **Automatisierungsfreundlich:** geplante Aufgaben, die ohne Ziel-Thread erstellt werden, binden sich an ihren ersten Thread und verwenden ihn weiter.
+- **Ausgearbeitete UI:** mitgelieferte Schriftarten Ubuntu, JetBrains Mono, Noto CJK und Noto Color Emoji; Emoji-Auswahl im Composer (`Shift+Alt+E`); sechs UI-Sprachen.
 
 ## Downloads
 
-Installer für macOS, Windows und Linux findest du auf der [Releases-Seite](../../releases); die neueste Version ist immer mit **latest** getaggt:
-
-| Plattform | Dateien |
-| --- | --- |
-| macOS (Apple Silicon) | `KlausVibe-<version>-mac-arm64.dmg` · `KlausVibe-<version>-mac-arm64.zip` |
-| Windows | `KlausVibe-<version>-win-x64.exe` |
-| Linux | `KlausVibe-<version>-linux-x86_64.AppImage` · `KlausVibe-<version>-linux-amd64.deb` · `KlausVibe-<version>-linux-x86_64.rpm` · `KlausVibe-<version>-linux-x64.pkg.tar.zst` |
-
-Jede App der *Vibe*-Familie wird mit der **gleichen Versionsnummer** veröffentlicht (derzeit 1.0.8). Der integrierte Updater prüft die neueste Version dieses Repositorys.
-
-> **macOS (Apple Silicon):** Der Build ist **unsigniert** (kein kostenpflichtiges Apple Developer Program), daher warnt Gatekeeper
-> beim ersten Start. Die App ist ad-hoc signiert — öffne sie einmal über **Rechtsklick → Öffnen** oder führe
-> `xattr -dr com.apple.quarantine "/Applications/KlausVibe.app"` aus.
+Installationsprogramme für macOS, Windows und Linux werden unter [Releases](../../releases) veröffentlicht. Der integrierte Updater prüft dieses Repository.
 
 ## Aus dem Quellcode bauen
 
@@ -44,4 +40,4 @@ ZCODE_KLAUS_IDENTITY=1 pnpm bundle:desktop -- --os linux --arch x64
 
 ## Lizenz & Namensnennung
 
-Basiert auf ZCode (Apache-2.0); die Lizenz und die NOTICE bleiben erhalten. KlausVibe ist ein unabhängiges Projekt und steht in keiner Verbindung zu ZCode/Z.ai oder Anthropic. Claude und Anthropic sind Marken ihrer jeweiligen Inhaber; das Logo wird mit Erlaubnis des Betreibers verwendet.
+Basiert auf ZCode (Apache-2.0); die Lizenz und NOTICE bleiben erhalten. KlausVibe ist ein unabhängiges Projekt und steht in keiner Verbindung zu ZCode/Z.ai oder Anthropic. Claude und Anthropic sind Marken ihrer jeweiligen Inhaber; das Logo wird mit Erlaubnis des Betreibers verwendet.
